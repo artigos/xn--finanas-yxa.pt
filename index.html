@@ -1,10 +1,11 @@
 ---
-layout: default
+layout: index
 title: Finanças.pt
+description: "Guias práticos e independentes sobre impostos e finanças em Portugal: IRS, IMI, IUC, Recibos Verdes, Caderneta Predial, Portal das Finanças e leilões."
 overview: true
 ---
 
-<span class="latest-article">Artigo sobre finanças</span>
+<span class="latest-article">Artigos sobre impostos e finanças em Portugal</span>
 
 <ul>
   {% for post in site.posts %}
@@ -12,6 +13,5 @@ overview: true
   {% endfor %}
 </ul>
 
-<span class="latest-article">Último artigo</span>
-
-{{ site.posts.first.content }}
+<hr />
+{% include ad_block.html %}

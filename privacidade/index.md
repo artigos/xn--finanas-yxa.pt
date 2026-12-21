@@ -1,37 +1,30 @@
 ---
-layout: default
+layout: index
 title: Política de Privacidade e Termos de Uso
+description: "Política de privacidade (RGPD), cookies, publicidade e aviso legal do Finanças.pt."
 ---
 
-#Política de Privacidade e Termos de Uso
-Todas as suas informações pessoais recolhidas, serão usadas para o ajudar a tornar a sua visita no nosso site o mais produtiva e agradável possível.
+# Política de Privacidade e Termos de Uso
 
-A garantia da confidencialidade dos dados pessoais dos utilizadores do nosso site é importante para o _finanças.pt_.
+A privacidade dos visitantes do **Finanças.pt** é importante para nós. Esta política explica como são tratados os dados durante a navegação no site, em conformidade com o **Regulamento Geral sobre a Proteção de Dados (RGPD, Regulamento (UE) 2016/679)** e a **Lei n.º 58/2019** (Portugal).
 
-Todas as informações pessoais relativas a membros, assinantes, clientes ou visitantes que usem o _finanças.pt_ serão tratadas em concordância com a Lei da Proteção de Dados Pessoais de 26 de outubro de 1998 (Lei n.º 67/98).
+## Natureza do site e aviso legal
 
-A informação pessoal recolhida pode incluir o seu nome, e-mail, número de telefone e/ou telemóvel, morada, data de nascimento e/ou outros.
+O **Finanças.pt** é um portal editorial independente com informação geral sobre impostos e finanças pessoais em Portugal. Não temos qualquer afiliação com a **Autoridade Tributária e Aduaneira (AT)** nem com o **Portal das Finanças** oficial (`portaldasfinancas.gov.pt`), e não prestamos aconselhamento fiscal ou jurídico personalizado.
 
-O uso do _finanças.pt_ pressupõe a aceitação deste Acordo de privacidade. A equipa do _finanças.pt_ reserva-se ao direito de alterar este acordo sem aviso prévio. Deste modo, recomendamos que consulte a nossa política de privacidade com regularidade de forma a estar sempre atualizado.
+## Dados de navegação e cookies
 
-##Os anúncios
-Tal como outros websites, coletamos e utilizamos informação contida nos anúncios. A informação contida nos anúncios, inclui o seu endereço IP (Internet Protocol), o seu ISP (Internet Service Provider, como o Sapo, Clix, ou outro), o browser que utilizou ao visitar o nosso website (como o Internet Explorer ou o Firefox), o tempo da sua visita e que páginas visitou dentro do nosso website.
+O Finanças.pt não exige registo de conta para consultar artigos. Utilizamos serviços de terceiros para análise de audiência e suporte publicitário:
 
-##Cookie DoubleClick Dart
-O Google, como fornecedor de terceiros, utiliza cookies para exibir anúncios no nosso website;
+* **Google Analytics:** recolhe estatísticas agregadas de visitas (páginas vistas, tipo de dispositivo, localização aproximada) para melhorar o site.
+* **Google AdSense:** utiliza cookies próprios e de parceiros para apresentar anúncios. Pode gerir ou desativar a personalização de anúncios nas [Definições de Anúncios da Google](https://adssettings.google.com/).
 
-Com o cookie DART, o Google pode exibir anúncios com base nas visitas que o leitor fez a outros websites na Internet;
+Pode desativar ou apagar cookies a qualquer momento nas definições do seu navegador.
 
-Os utilizadores podem desativar o cookie DART visitando a Política de privacidade da rede de conteúdo e dos anúncios do Google.
+## Ligações para sites de terceiros
 
-##Os Cookies e Web Beacons
-Utilizamos cookies para armazenar informação, tais como as suas preferências pessoas quando visita o nosso website. Isto poderá incluir um simples popup, ou uma ligação em vários serviços que providenciamos, tais como fóruns.
+O Finanças.pt contém ligações para websites externos, incluindo portais oficiais do Estado Português. Não somos responsáveis pelas políticas de privacidade ou conteúdos desses websites.
 
-Em adição também utilizamos publicidade de terceiros no nosso website para suportar os custos de manutenção. Alguns destes publicitários, poderão utilizar tecnologias como os cookies e/ou web beacons quando publicitam no nosso website, o que fará com que esses publicitários (como o Google através do Google AdSense) também recebam a sua informação pessoal, como o endereço IP, o seu ISP, o seu browser, etc. Esta função é geralmente utilizada para geotargeting (mostrar publicidade de Lisboa apenas aos leitores oriundos de Lisboa por ex.) ou apresentar publicidade direcionada a um tipo de utilizador (como mostrar publicidade de restaurante a um utilizador que visita sites de culinária regularmente, por ex.).
+## Os seus direitos (RGPD)
 
-Você detém o poder de desligar os seus cookies, nas opções do seu browser, ou efetuando alterações nas ferramentas de programas Anti-Virus, como o Norton Internet Security. No entanto, isso poderá alterar a forma como interage com o nosso website, ou outros websites. Isso poderá afetar ou não permitir que faça logins em programas, sites ou fóruns da nossa e de outras redes.
-
-##Ligações a Sites de terceiros
-O _finanças.pt_ possui ligações para outros sites, os quais, a nosso ver, podem conter informações / ferramentas úteis para os nossos visitantes. A nossa política de privacidade não é aplicada a sites de terceiros, pelo que, caso visite outro site a partir do nosso deverá ler a politica de privacidade do mesmo.
-
-Não nos responsabilizamos pela política de privacidade ou conteúdo presente nesses mesmos sites.
+Nos termos do RGPD, tem o direito de solicitar acesso, retificação ou eliminação de quaisquer dados pessoais eventualmente tratados, bem como apresentar reclamação junto da **CNPD (Comissão Nacional de Proteção de Dados)** (`www.cnpd.pt`).

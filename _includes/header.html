@@ -1,11 +1,10 @@
 <header>
   <h1><a href="/">Finanças.pt</a></h1>
-  <p>Informações sobre finanças.</p>
-  <div class="header-banner-large">
+  <p>Guias independentes sobre impostos e finanças em Portugal.</p>
+
+  {% unless page.url == "/404.html" %}
+  <div class="header-banner" style="margin-top: 16px;">
     {% include adsense.html %}
   </div>
-
-  <div class="header-banner-small">
-    {% include ad_block.html %}
-  </div>
+  {% endunless %}
 </header>

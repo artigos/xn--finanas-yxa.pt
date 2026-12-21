@@ -1,4 +1,8 @@
+title: Finanças.pt
+description: "Guias práticos e independentes sobre impostos e finanças em Portugal: IRS, IMI, IUC, Recibos Verdes, Caderneta Predial, Portal das Finanças e leilões."
+url: "https://xn--finanas-yxa.pt"
 post_dirs: false
 markdown: kramdown
+ga4_id: ""
 plugins:
   - jekyll-sitemap
