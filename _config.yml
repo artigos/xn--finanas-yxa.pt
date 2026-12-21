@@ -3,6 +3,6 @@ description: "Guias práticos e independentes sobre impostos e finanças em Port
 url: "https://xn--finanas-yxa.pt"
 post_dirs: false
 markdown: kramdown
-ga4_id: ""
+ga4_id: "G-E78G0MF90D"
 plugins:
   - jekyll-sitemap
